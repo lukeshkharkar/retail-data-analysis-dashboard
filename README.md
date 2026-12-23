@@ -31,3 +31,10 @@ To provide business insights through data cleaning and visualization, helping th
 
 ## Conclusion
 Geetanjali Fashion can boost sales by targeting marketing efforts toward women aged 30–49 in high-performing regions like Maharashtra. Personalized promotions and better engagement on popular platforms could improve retention and conversion
+---
+
+## Live Interactive Dashboard
+
+Explore the interactive Excel dashboard using the link below.
+
+[📊 View Live Dashboard](https://1drv.ms/x/c/3ec10dc708534ed8/IQDo29YvMcPJR5sd6tvFc9R6AaQNP8T6dk9hl1bl5QYGzk8?e=VNFZ90)
