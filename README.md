@@ -1,5 +1,9 @@
 # Geetanjali Fashion Data Analysis Dashboard
 
+## Dashboard Preview
+
+![Geetanjali Fashion Dashboard](GeetanjaliDashboard.png)
+
 An interactive Excel dashboard created as part of the *Engineering Informatics* course to analyze annual sales data of Geetanjali Fashion for 2022.
 
 ## Objective
@@ -26,8 +30,4 @@ To provide business insights through data cleaning and visualization, helping th
 - Over 90% of orders were delivered
 
 ## Conclusion
-Geetanjali Fashion can boost sales by targeting marketing efforts toward women aged 30–49 in high-performing regions like Maharashtra. Personalized promotions and better engagement on popular platforms could improve retention and conversion.
-
-## Dashboard Preview
-
-![Geetanjali Fashion Dashboard](GeetanjaliDashboard.png)
+Geetanjali Fashion can boost sales by targeting marketing efforts toward women aged 30–49 in high-performing regions like Maharashtra. Personalized promotions and better engagement on popular platforms could improve retention and conversion
